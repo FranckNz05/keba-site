@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEBA · Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application KEBA : quelles données sont utilisées, pourquoi, et comment les supprimer.">
+<style>
+  :root { --ink:#0f1a17; --text2:#4b5b56; --accent:#14a06a; --line:#e3e8e6; --bg:#f7f8f6; --card:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#eef3f1; --text2:#a7b4af; --accent:#2fd193; --line:#26302d; --bg:#0e1311; --card:#151c19; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:8px; }
+  .logo { width:44px; height:44px; border-radius:12px; background:var(--accent); color:#fff; display:grid; place-items:center; font-weight:800; }
+  h1 { font-size:28px; line-height:1.2; margin:16px 0 4px; }
+  h2 { font-size:20px; margin:32px 0 8px; }
+  h3 { font-size:16px; margin:20px 0 6px; }
+  p, li { color:var(--ink); }
+  .muted { color:var(--text2); font-size:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 20px; margin:16px 0; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; vertical-align:top; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--text2); font-weight:600; }
+  a { color:var(--accent); }
+  nav.lang { font-size:14px; }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
+  @media (max-width:560px) { table, thead, tbody, tr, th, td { display:block; } thead { display:none; } td { border:0; padding:2px 0; } tr { border-bottom:1px solid var(--line); padding:8px 0; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo">K</div>
+  <strong>KEBA</strong>
+</header>
+<nav class="lang"><a href="#fr">Français</a> · <a href="#en">English</a></nav>
+
+<section id="fr">
+<h1>Politique de confidentialité</h1>
+<p class="muted">Dernière mise à jour : 5 décembre 2026</p>
+
+<div class="card">
+  <strong>En bref</strong>
+  <ul>
+    <li>KEBA fonctionne <strong>sans compte</strong> : pas de nom, pas d'e-mail, pas de numéro de téléphone.</li>
+    <li>Ta <strong>position</strong> sert à placer tes signalements, à vérifier que tu es sur place pour confirmer, et à t'alerter de ce qui se passe près de toi.</li>
+    <li>Ce que tu publies (signalement, description, photo) est <strong>visible par les autres utilisateurs</strong>, sous un pseudo anonyme.</li>
+    <li>Aucune publicité, aucune revente de données, aucun suivi publicitaire.</li>
+  </ul>
+</div>
+
+<h2>1. Qui est responsable de tes données</h2>
+<p>L'application KEBA est développée par Franck Nz. Pour toute question sur tes données ou pour exercer tes droits, écris à <a href="mailto:thisisfrancknz@gmail.com?subject=KEBA%20-%20donn%C3%A9es%20personnelles">thisisfrancknz@gmail.com</a>.</p>
+
+<h2>2. Les données utilisées</h2>
+<table>
+  <thead><tr><th>Donnée</th><th>Pourquoi</th><th>Visible par</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Identifiant anonyme de l'appareil</strong>, créé au premier lancement, et un pseudo généré (ex. « Piéton gris 2 »)</td><td>Relier tes signalements, confirmations et réglages à ton téléphone, sans compte ; limiter les abus.</td><td>Le pseudo est visible des autres utilisateurs ; l'identifiant ne l'est pas.</td></tr>
+    <tr><td><strong>Position précise</strong> au moment où tu signales ou confirmes</td><td>Placer le signalement sur la carte ; vérifier que tu es sur place pour confirmer.</td><td>La position d'un signalement est publique (elle s'affiche sur la carte). Celle d'une confirmation ne l'est pas.</td></tr>
+    <tr><td><strong>Dernière position connue</strong> pendant que l'app est ouverte</td><td>Afficher ce qui est autour de toi et t'envoyer les alertes de proximité. Elle est remplacée à chaque mise à jour : nous ne gardons pas l'historique de tes déplacements.</td><td>Personne.</td></tr>
+    <tr><td><strong>Contenu publié</strong> : type de signalement, description (140 caractères max.), photos, votes « toujours là / plus là »</td><td>Informer les autres utilisateurs et fiabiliser les signalements.</td><td>Tous les utilisateurs.</td></tr>
+    <tr><td><strong>Réglages d'alerte</strong> (rayon, types, heures silencieuses), langue</td><td>T'envoyer seulement les alertes que tu veux, dans ta langue.</td><td>Personne.</td></tr>
+    <tr><td><strong>Jeton de notification</strong> (Firebase Cloud Messaging)</td><td>T'envoyer les alertes push.</td><td>Personne.</td></tr>
+    <tr><td><strong>Statistiques d'usage liées à tes signalements</strong> : nombre de vues, de confirmations, points et score de fiabilité</td><td>Classer les signalements et récompenser les contributeurs fiables.</td><td>Ton score et tes points sont visibles sur ton profil anonyme.</td></tr>
+    <tr><td><strong>Signalements d'abus</strong> que tu envoies</td><td>Modérer les contenus.</td><td>L'équipe de modération.</td></tr>
+  </tbody>
+</table>
+<p>KEBA n'accède ni à tes contacts, ni à tes messages, ni à ta galerie entière : seule la photo que tu choisis ou prends est envoyée. La position n'est pas utilisée quand l'app est fermée.</p>
+
+<h2>3. Signalements « Sécurité »</h2>
+<p>Les signalements de la catégorie Sécurité (agression, violence, vol, personne disparue…) peuvent être examinés par l'équipe KEBA et <strong>transmis aux autorités compétentes</strong> (police, mairie) de la zone concernée, avec leur position, leur description et leurs photos. Ils peuvent ne pas apparaître sur la carte publique. N'y indique pas d'informations sur une personne qui ne seraient pas nécessaires.</p>
+
+<h2>4. Services tiers</h2>
+<p>KEBA s'appuie sur les services suivants, qui reçoivent uniquement ce qui est nécessaire à leur fonctionnement :</p>
+<ul>
+  <li><strong>Supabase</strong> : hébergement de la base de données, des photos et de l'identifiant anonyme.</li>
+  <li><strong>Google Firebase Cloud Messaging</strong> : envoi des notifications push (jeton de l'appareil).</li>
+  <li><strong>OpenFreeMap</strong> et <strong>MapTiler</strong> : fonds de carte (plan, satellite). Ils reçoivent les demandes de tuiles de la zone affichée, comme tout site de cartes.</li>
+  <li><strong>FOSSGIS / OpenStreetMap (OSRM)</strong> : calcul des itinéraires (point de départ et d'arrivée).</li>
+  <li><strong>Open-Meteo</strong> : météo ; reçoit ta position arrondie à environ 1 km.</li>
+  <li><strong>BigDataCloud</strong> : nom de la ville affiché dans la météo ; reçoit ta position arrondie à environ 1 km.</li>
+  <li><strong>Apple</strong> et <strong>Google</strong> : distribution de l'app et, selon tes réglages, statistiques de plantage anonymes de leurs systèmes.</li>
+</ul>
+<p>Ces services peuvent traiter des données hors de ton pays. Nous ne vendons ni ne louons aucune donnée.</p>
+
+<h2>5. Combien de temps</h2>
+<ul>
+  <li>Un signalement est actif quelques heures selon son type, puis expire. Les signalements expirés et leurs confirmations sont conservés pour les statistiques et la fiabilité, sans lien avec ton identité réelle.</li>
+  <li>La dernière position connue est remplacée à chaque mise à jour.</li>
+  <li>Les données liées à ton identifiant anonyme sont conservées tant que tu utilises l'app, et supprimées sur demande.</li>
+</ul>
+
+<h2>6. Tes droits et la suppression</h2>
+<p>Tu peux à tout moment :</p>
+<ul>
+  <li>retirer l'autorisation de localisation ou de notifications dans les réglages de ton téléphone ;</li>
+  <li>clôturer tes propres signalements depuis l'app ;</li>
+  <li>demander l'accès, la correction ou la <strong>suppression</strong> de toutes les données liées à ton appareil en écrivant à <a href="mailto:thisisfrancknz@gmail.com?subject=KEBA%20-%20suppression%20de%20mes%20donn%C3%A9es">thisisfrancknz@gmail.com</a>, en indiquant ton pseudo (visible dans Moi). Nous répondons sous 30 jours.</li>
+</ul>
+<p>Désinstaller l'app arrête toute collecte. Si tu résides dans l'Union européenne, tu peux aussi saisir l'autorité de protection des données de ton pays (en France, la CNIL).</p>
+
+<h2>7. Sécurité</h2>
+<p>Les échanges entre l'app et nos serveurs sont chiffrés (HTTPS). L'accès aux données est limité par des règles d'accès par appareil ; les dossiers transmis aux autorités ne sont accessibles qu'à l'équipe habilitée du back-office.</p>
+
+<h2>8. Enfants</h2>
+<p>KEBA n'est pas destinée aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.</p>
+
+<h2>9. Modifications</h2>
+<p>En cas de changement important, la date en haut de cette page est mise à jour et l'app peut t'en informer.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy policy</h1>
+<p class="muted">Last updated: December 5, 2026</p>
+
+<div class="card">
+  <strong>In short</strong>
+  <ul>
+    <li>KEBA works <strong>without an account</strong>: no name, no e-mail, no phone number.</li>
+    <li>Your <strong>location</strong> is used to place your reports, to check that you are on site when confirming, and to alert you about what happens near you.</li>
+    <li>What you publish (report, description, photo) is <strong>visible to other users</strong>, under an anonymous nickname.</li>
+    <li>No ads, no sale of data, no advertising tracking.</li>
+  </ul>
+</div>
+
+<h2>1. Who is responsible</h2>
+<p>The KEBA app is developed by Franck Nz. For any question about your data or to exercise your rights, write to <a href="mailto:thisisfrancknz@gmail.com?subject=KEBA%20-%20personal%20data">thisisfrancknz@gmail.com</a>.</p>
+
+<h2>2. Data used</h2>
+<ul>
+  <li><strong>Anonymous device identifier</strong> created at first launch, and a generated nickname: links your reports, confirmations and settings to your phone without an account. The nickname is visible to others; the identifier is not.</li>
+  <li><strong>Precise location</strong> when you report or confirm: places the report on the map (public) and checks you are on site (confirmation location is not public).</li>
+  <li><strong>Last known location</strong> while the app is open: shows what is around you and sends proximity alerts. It is overwritten on each update; no movement history is kept.</li>
+  <li><strong>Published content</strong>: report type, description (max. 140 characters), photos, "still there / gone" votes. Visible to all users.</li>
+  <li><strong>Alert settings</strong> and language; <strong>push token</strong> (Firebase Cloud Messaging); <strong>contribution stats</strong> (views, confirmations, points, reliability score); <strong>abuse reports</strong> you send.</li>
+</ul>
+<p>KEBA does not access your contacts, messages or whole photo library: only the photo you pick or take is sent. Location is not used when the app is closed.</p>
+
+<h2>3. "Safety" reports</h2>
+<p>Reports in the Safety category (assault, violence, theft, missing person…) may be reviewed by the KEBA team and <strong>forwarded to the relevant authorities</strong> (police, city hall) for the area, with their location, description and photos. They may not appear on the public map.</p>
+
+<h2>4. Third-party services</h2>
+<p>Supabase (database, photos, anonymous identifier), Google Firebase Cloud Messaging (push), OpenFreeMap and MapTiler (map tiles), FOSSGIS / OpenStreetMap OSRM (routing), Open-Meteo (weather, location rounded to about 1 km), BigDataCloud (city name, location rounded to about 1 km), Apple and Google (app distribution). They only receive what they need. We never sell or rent data.</p>
+
+<h2>5. Retention</h2>
+<p>Reports are active for a few hours depending on their type, then expire; expired reports are kept for statistics and reliability. The last known location is overwritten on each update. Data linked to your anonymous identifier is kept while you use the app and deleted on request.</p>
+
+<h2>6. Your rights and deletion</h2>
+<p>You can revoke location or notification permissions in your phone settings, close your own reports in the app, and request access, correction or <strong>deletion</strong> of all data linked to your device by writing to <a href="mailto:thisisfrancknz@gmail.com?subject=KEBA%20-%20delete%20my%20data">thisisfrancknz@gmail.com</a> with your nickname (shown in Me). We answer within 30 days. Uninstalling the app stops all collection.</p>
+
+<h2>7. Security, children, changes</h2>
+<p>Traffic between the app and our servers is encrypted (HTTPS) and access is restricted per device. KEBA is not intended for children under 13. If this policy changes significantly, the date above is updated.</p>
+</section>
+</main>
+</body>
+</html>
