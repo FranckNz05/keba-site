@@ -29,11 +29,16 @@
   <h1>Un signalement a été partagé avec toi</h1>
   <p>Ouvre-le dans KEBA pour le voir sur la carte, savoir s'il est confirmé et y aller.</p>
   <a class="btn primary" id="open" href="keba://open/map">Ouvrir dans KEBA</a>
-  <a class="btn ghost" href="https://apps.apple.com/app/id6841589704">Télécharger sur l'App Store</a>
-  <p class="small">Bientôt sur Google Play · <a href="../confidentialite.html">Confidentialité</a></p>
+  <a class="btn ghost" id="ios" href="https://apps.apple.com/app/id6841589704">Télécharger sur l'App Store</a>
+  <a class="btn ghost" id="android" href="https://play.google.com/store/apps/details?id=app.keba.keba">Télécharger sur Google Play</a>
+  <p class="small"><a href="../confidentialite.html">Confidentialité</a></p>
 </div>
 <script>
   // Lien partagé : .../s/?r=<id du signalement>
+  // Sur téléphone, on ne garde que le magasin du système.
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua)) document.getElementById('ios').style.display = 'none';
+  else if (/iPhone|iPad|iPod/i.test(ua)) document.getElementById('android').style.display = 'none';
   var id = new URLSearchParams(location.search).get('r') || '';
   if (/^[A-Za-z0-9-]{1,64}$/.test(id)) {
     var deep = 'keba://open/r/' + id;
